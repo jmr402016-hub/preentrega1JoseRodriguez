@@ -1,0 +1,90 @@
+/* Estilos generales */
+body {
+    font-family: 'Times New Roman', Times, serif;
+    background-color: #e3c139;
+    margin: 0;
+    padding: 0;
+    color: #333;
+}
+
+/* Navegación superior */
+nav {
+    background-color: #e3c139;
+    padding: 20px;
+    border-radius: 5px;
+    margin: 20px;
+    text-align: center;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    padding: 0;
+    margin: 0;
+}
+
+nav a {
+    text-decoration: none;
+    color: #0077cc;
+    font-weight: bold;
+    padding: 10px 15px;
+    border-radius: 5px;
+    transition: background-color 0.3s;
+}
+
+nav a:hover {
+    background-color: #e42b2b;
+}
+
+/* Encabezado */
+header {
+    text-align: center;
+    padding: 30px 20px;
+}
+
+/* Galería de imágenes */
+.galeria {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    padding: 20px;
+    flex-wrap: wrap;
+}
+
+.galeria img {
+    width: 300px;
+    height: auto;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+/* Secciones */
+section {
+    padding: 20px;
+    margin: 20px;
+    background-color: #df874c;
+    border-radius: 5px;
+}
+
+/* Navegador inferior */
+.navegador-inferior {
+    margin: 40px 0;
+    text-align: center;
+}
+
+.navegador-inferior a {
+    margin: 0 10px;
+    text-decoration: none;
+    color: #0077cc;
+    font-weight: bold;
+    padding: 8px 12px;
+    border-radius: 5px;
+    background-color: #ffffff;
+    transition: background-color 0.3s;
+}
+
+.navegador-inferior a:hover {
+    background-color: #ec3838;
+}
